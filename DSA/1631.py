@@ -20,4 +20,3 @@ class Solution:
                         diff=abs(heights[r][c]-heights[new_r][new_c])
                         new_effort=max(effort, diff)
                         if (new_r, new_c) not in visited: heapq.heappush(heap, (new_effort, new_r, new_c))
-
