@@ -1,3 +1,5 @@
+from collections import Counter
+
 class Solution:
     # Need Counter
     # Move it to result stack `t` and reduce it.
