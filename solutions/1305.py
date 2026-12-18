@@ -27,23 +27,23 @@ class Solution:
 class Solution:
     def getAllElements(self, root1: TreeNode | None, root2: TreeNode | None) -> list[int]:
 
-        def get_elements(node: TreeNode, result:list=None):
+        def getElements(node: TreeNode, result:list=None):
             if result is None: result=[]
-            if node.left is not None: get_elements(node.left, result)
+            if node.left is not None: getElements(node.left, result)
             if node.val is not None: result.append(node.val)
-            if node.right: get_elements(node.right, result)
+            if node.right: getElements(node.right, result)
             return result
 
         if (not root1 and not root2): return []
-        if not root1: return get_elements(root2)
-        if not root2: return get_elements(root1)
+        if not root1: return getElements(root2)
+        if not root2: return getElements(root1)
 
         if root1 is not None:
             res_one = []
-            res_one = get_elements(root1, res_one)
+            res_one = getElements(root1, res_one)
         if root2 is not None:
             res_two = []
-            res_two = get_elements(root2, res_two)
+            res_two = getElements(root2, res_two)
 
         result = []
         i, j = 0, 0
